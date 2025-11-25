@@ -22,7 +22,13 @@
     "noUnusedParameters": true,
     "erasableSyntaxOnly": false,
     "noFallthroughCasesInSwitch": true,
-    "noUncheckedSideEffectImports": true
+    "noUncheckedSideEffectImports": true,
+/*
+    "allowJs": true,
+    "resolveJsonModule": true,
+    "esModuleInterop": true
+*/
+
   },
   "include": ["src"]
 }

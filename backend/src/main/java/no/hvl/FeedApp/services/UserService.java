@@ -30,7 +30,7 @@ public class UserService {
         if (userRepo.findByUsername(request.username()).isPresent()) {
             throw new IllegalArgumentException("Username already exists");
         }
-        String hashed = passwordEncoder .encode(request.password());
+        String hashed = passwordEncoder.encode(request.password());
         User user = new User();
         user.setUsername(request.username());
         user.setEmail(request.email());
